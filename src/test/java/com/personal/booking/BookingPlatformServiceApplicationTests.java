@@ -1,0 +1,13 @@
+package com.personal.booking;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class BookingPlatformServiceApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
