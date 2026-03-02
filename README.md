@@ -220,7 +220,7 @@ http://localhost:8080/swagger-ui.html
 
 # Browse Shows
 
-GET /api/shows?movieName=Inception&city=Bangalore&showDate=2025-01-01
+GET /api/shows?movieName=Inception&city=Bangalore&showDate=2026-03-03
 
 # Book Seats
 

@@ -40,7 +40,7 @@ public class DataInitializer implements CommandLineRunner {
                         .movieName("Inception")
                         .theatreName("PVR Cinemas")
                         .city("Bangalore")
-                        .showDate("2025-01-01")
+                        .showDate("2026-03-03")
                         .showTime("10:00 AM")
                         .build();
 
